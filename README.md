@@ -22,23 +22,33 @@
 
 | Area | Detected Technologies & Frameworks |
 | :--- | :--- |
-| **Languages** | TypeScript, Python, JavaScript, HTML5, CSS3, SQL |
-| **Frontend & UI** | React 19, Next.js 16 (App Router/Turbopack), Tailwind CSS v4, Framer Motion, Vite 8 |
-| **Backend & Systems** | Cloudflare Workers, Cloudflare D1 (SQLite), Flask, Prisma ORM, PostgreSQL, SQLite3 |
-| **DevOps & Security** | Cloudflare Pages, Cloudflare Edge Network, Workers AI (Llama 3.1 8B), Multi-LLM Waterfall (Gemini / OmniRoute / Groq), Extended Detection & Response (XDR), Automated Webhook Dispatchers (Telegram/Discord) |
+| **Languages** | TypeScript, Python, JavaScript (ES6+), SQL, HTML5, CSS3 |
+| **Frontend & UI** | React 19, Next.js 16 (App Router / Turbopack), Tailwind CSS (v4), Vite 8, Framer Motion, Vanilla JS DOM |
+| **Backend & Systems** | Cloudflare Workers, Flask, Prisma ORM, PostgreSQL, Cloudflare D1 (SQLite), SQLite3, Edge APIs |
+| **DevOps & Security** | Cloudflare Pages, Workers AI (Llama 3.1 8B), Gemini / Groq LLM Waterfalls, Extended Detection & Response (XDR), Network Vulnerability Scanning, Threat Intelligence |
 
 ---
 
 ### 🚀 Automated Repository Digest
 
-Subharup Biswas demonstrates an exceptional engineering focus across edge-computed serverless systems, real-time observability pipelines, full-stack application development, and cybersecurity engineering. The codebase reflects a commitment to modern architecture—leveraging bleeding-edge frameworks like Next.js 16, React 19, and Tailwind v4 alongside cloud-native serverless runtimes like Cloudflare Workers and D1 databases. Key architectural strengths include low-latency edge deployment, deterministic fallback systems, AI integration via dynamic LLM cascades, and clean bitwise mathematical computations for networking infrastructure.
+Subharup Biswas demonstrates an advanced full-stack engineering profile centered on edge computing, high-performance web systems, and serverless operational architecture. The repository ecosystem reflects a strong mastery of modern frontend and backend primitives, leveraging Next.js 16, React 19, and Tailwind CSS v4 paired with lightweight edge infrastructure like Cloudflare Workers and D1 databases. Systems are designed for extreme responsiveness, consistently maintaining high lighthouse audit performance, edge prerendering, and accessible, WCAG-compliant UI design patterns.
 
-His projects showcase strong cross-domain proficiency ranging from low-level OS configuration auditing and threat vector scanning to high-throughput financial tracking and network topology visualization. By combining rigorous engineering principles (such as local time synchronization, cost-effective LLM waterfalls, and static edge pre-rendering) with robust user experiences, the repositories highlight a developer capable of building resilient, enterprise-grade software platforms across the entire stack.
+Beyond standard web application development, the codebase highlights deep expertise in systems programming, networking logic, and AI model orchestration. Projects span from Python-driven Extended Detection and Response (XDR) security engines performing threat intelligence and OS auditing to distributed monitoring services using multi-tiered LLM waterfalls (Gemini, OmniRoute, Groq, and Workers AI Llama 3.1) for automated root-cause analysis and predictive forecasting.
 
-*   [PulsePing](https://github.com/SubharupBiswas/pulseping) — Production-grade serverless operational monitoring and uptime tracking engine built with Next.js 16 (Turbopack), Prisma ORM, and PostgreSQL. Features real-time API monitoring, inverse heartbeat tracking, sub-second public status boards, and an automated multi-provider AI root-cause analysis cascade (Gemini → OmniRoute → Groq waterfall).
-*   [RupeeCheck-AI](https://github.com/SubharupBiswas/RupeeCheck-AI) — 24/7 USD/INR edge FX tracking and forecasting engine deployed on Cloudflare Workers and D1 SQLite. Features 30-day rate forecasting via edge-deployed LLMs (Workers AI / Llama 3.1 8B) with deterministic mathematical fallback layers, paired with automated multi-channel alert dispatchers for Telegram and Discord.
-*   [VULNEXUS](https://github.com/SubharupBiswas/VULNEXUS) — Modular Extended Detection and Response (XDR) cybersecurity platform engineered in Python, Flask, and SQLite. Delivers automated SOC capabilities, network vulnerability scanning, OS configuration auditing, threat intelligence lookup, and unified IST backend time localization across cross-platform targets (macOS, Windows, Linux).
-*   [cidr-subnet-calculator](https://github.com/SubharupBiswas/cidr-subnet-calculator) — High-performance IPv4 CIDR subnet engine, binary stream topology visualizer, and Variable Length Subnet Mask (VLSM) planner built using Next.js 16, React 19, and Tailwind CSS v4, achieving 100/100 Lighthouse performance metrics.
+* **[PulsePing](https://github.com/SubharupBiswas/pulseping)**
+  * Engineered a serverless operational monitoring platform using Next.js 16 (Turbopack), React 19, Prisma ORM, and PostgreSQL via local TCP connection pooling.
+  * Implemented an automated multi-provider AI failure root-cause analysis waterfall (Gemini → OmniRoute → Groq) to minimize API overhead while delivering real-time incident insights.
+  * Architected high-concurrency tracking for inverse background job heartbeats and low-latency public status boards.
+
+* **[RupeeCheck-AI](https://github.com/SubharupBiswas/RupeeCheck-AI)**
+  * Deployed a 100% free-tier serverless edge FX tracker on Cloudflare Workers and Cloudflare D1 (SQLite).
+  * Integrated edge-based LLM forecasting (Llama 3.1 8B via Workers AI) with deterministic mathematical fallbacks to project 30-day USD/INR exchange rates.
+  * Built automated multi-channel event dispatchers streaming hourly market summaries and threshold alerts to Telegram and Discord.
+
+* **[VULNEXUS](https://github.com/SubharupBiswas/VULNEXUS)**
+  * Developed a modular Extended Detection and Response (XDR) cybersecurity engine in Python and Flask featuring an integrated SQLite3 security telemetry store.
+  * Implemented local network vulnerability scanning, threat intelligence lookups, malware signature analysis, and OS security configuration auditing.
+  * Re-engineered timezone synchronization across database hooks, audit logs, and
 
 <!-- AUTO-SUMMARY:END -->
 
