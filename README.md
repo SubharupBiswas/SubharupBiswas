@@ -23,39 +23,37 @@
 | Area | Detected Technologies & Frameworks |
 | :--- | :--- |
 | **Languages** | TypeScript, Python, JavaScript (ES6+), SQL, HTML5, CSS3 |
-| **Frontend & UI** | React 19, Next.js 16 (App Router & Turbopack), Vite, Tailwind CSS v4, Framer Motion, WCAG AA/AAA Design Systems |
-| **Backend & Systems** | Node.js, Flask, Prisma ORM, PostgreSQL (TCP Connection Pool), SQLite, Cloudflare D1, RESTful APIs, IPv4/VLSM Binary Bitwise Engines |
-| **DevOps & Security** | Cloudflare Workers & Pages, Cloudflare Workers AI (Llama 3.1 8B), XDR Security Scanning, Threat Intelligence & Malware Analysis, Uptime/Latency Monitoring, Edge Compute |
+| **Frontend & UI** | Next.js 16 (App Router / Turbopack), React 19, Tailwind CSS v4, Vite 8, Framer Motion |
+| **Backend & Systems** | Node.js, Flask, Prisma ORM, PostgreSQL (TCP Connection Pool), Cloudflare D1 (SQLite), SQLite3, Cloudflare Workers AI (Llama 3.1 8B) |
+| **DevOps & Security** | Cloudflare Pages & Workers, Extended Detection & Response (XDR), Threat Intelligence & Malware Signature Auditing, Automated AI Waterfall Orchestration (Gemini / OmniRoute / Groq), Webhook Alerting (Telegram, Discord), IPv4 CIDR / VLSM Networking |
 
 ---
 
 ### 🚀 Automated Repository Digest
 
-Subharup Biswas demonstrates an engineering focus spanning modern edge architectures, low-latency web platforms, and automated security and telemetry tooling. Across the analyzed repositories, there is consistent adoption of bleeding-edge web standards—particularly React 19, Next.js 16, TypeScript, and Tailwind CSS v4—paired with distributed serverless primitives like Cloudflare Workers, Cloudflare D1, and edge-native AI inferencing. Biswas repeatedly prioritizes exceptional runtime performance, zero-latency rendering, accessibility (WCAG AA/AAA compliance), and deterministic fallback strategies for mission-critical operations.
+Subharup Biswas demonstrates an engineering focus centered on modern edge architectures, systems observability, and distributed web platforms. The developer consistently implements state-of-the-art web frameworks—specifically pairing Next.js 16 and React 19 with Tailwind CSS v4—to build high-throughput, low-latency applications deployed across Cloudflare edge infrastructure and local database clusters. The repositories emphasize strict adherence to interface performance benchmarks, perfect accessibility audits, and robust type safety across all layers.
 
-Beyond client-facing applications, the codebases highlight expertise in systems infrastructure, cybersecurity tooling, and distributed observability. Biswas designs fault-tolerant systems featuring automated multi-provider AI fallback cascades, custom networking algorithms for bitwise CIDR computation, and enterprise-grade Extended Detection and Response (XDR) telemetry engines. This balance between high-performance systems engineering, resilient API design, and intuitive visual ergonomics underlines a well-rounded technical capability.
-
-#### Featured Projects
+Beyond frontend engineering, the portfolio showcases deep competency in network systems, defensive cybersecurity, and resilient AI integrations. Projects range from custom subnet topologies and binary stream visualizers to multi-model AI waterfall engines that optimize operational incident triaging. Whether building security operation center (SOC) tooling or 24/7 automated edge financial trackers, the architectures prioritize fault tolerance, deterministic fallback mechanisms, and zero-downtime execution.
 
 * **[PulsePing](https://github.com/SubharupBiswas/pulseping)**
-  * **Architecture & Telemetry:** Enterprise-ready serverless uptime, latency, and inverse background heartbeat monitor built on Next.js 16 (Turbopack), Prisma, and pooled PostgreSQL.
-  * **Cost-Aware Resilient AI:** Implements a cascading AI root-cause analysis waterfall (Gemini → OmniRoute → Groq) to analyze operational failures without incurring uncontrolled API expenses.
-  * **Zero-Downtime Presentation:** Serves public status dashboards engineered with sub-second response times for live service health transparent reporting.
-
-* **[VULNEXUS](https://github.com/SubharupBiswas/VULNEXUS)**
-  * **Unified Security Engine:** Enterprise-grade Extended Detection and Response (XDR) platform delivering automated local network vulnerability discovery, real-time threat intelligence lookup, and OS configuration auditing.
-  * **Modular Python Core:** Houses an automated SOC engine powered by Flask and SQLite3, exposing unified control center metrics inside a responsive dashboard.
-  * **Precision Audit Pipeline:** Features localized timezone auditing hooks (IST standardization) across database writes, login telemetry, and configuration assessment logs.
+  * Enterprise-grade uptime and latency monitoring SaaS engineered with Next.js 16 (Turbopack), Prisma ORM, and PostgreSQL over local TCP connection pooling.
+  * Implements cost-efficient AI Root Cause Analysis (RCA) leveraging a prioritized multi-provider fallback cascade (Gemini → OmniRoute → Groq).
+  * Features real-time API health checks, inverse background job heartbeat monitoring, and sub-second public status dashboards.
 
 * **[RupeeCheck-AI](https://github.com/SubharupBiswas/RupeeCheck-AI)**
-  * **Edge-Native Serverless Stack:** 24/7 USD/INR currency tracker and forecasting engine running entirely on Cloudflare Workers, Cloudflare D1 SQLite, and Vite.
-  * **Edge AI with Deterministic Fallbacks:** Leverages Cloudflare Workers AI (Meta Llama 3.1 8B) for 30-day rate minimum projections, supported by mathematical fallbacks in case of LLM inference timeout.
-  * **Event-Driven Dispatch:** Automates real-time market updates and threshold-based push notifications directly into Discord and Telegram channels.
+  * Zero-cost, 24/7 serverless edge FX tracker built on Cloudflare Workers, Cloudflare D1 SQLite, and a Vite/React 19 client.
+  * Generates 30-day rate forecasts directly at the edge via Workers AI (Llama 3.1 8B) backed by deterministic mathematical models.
+  * Automatically coordinates hourly market metrics and anomaly dispatches to external communication channels via Telegram and Discord webhooks.
+
+* **[VULNEXUS](https://github.com/SubharupBiswas/VULNEXUS)**
+  * Extended Detection and Response (XDR) cybersecurity platform written in Python and Flask for local network vulnerability scanning and OS auditing.
+  * Integrates real-time threat intelligence lookups, signature-based malware detection, and automated SOC control room utilities.
+  * Re-engineered with unified India Standard Time (Asia/Kolkata) persistence hooks across SQLite audit logs and live frontend interfaces.
 
 * **[cidr-subnet-calculator](https://github.com/SubharupBiswas/cidr-subnet-calculator)**
-  * **High-Performance Bitwise Engine:** IPv4 CIDR subnetting calculator, VLSM planner, and binary stream topology visualizer built with Next.js 16 and TypeScript.
-  * **Perfect Quality Metrics:** Audited and optimized for straight 100/100 Lighthouse scores across Performance, Accessibility, Best Practices, and SEO.
-  * **Deep Network Tooling:** Translates complex subnetwork masks and address allocations into responsive, real-time graphical bitstream allocations for network engineers.
+  * Ultra-fast IPv4 CIDR subnet engine featuring interactive binary stream topology visualization and Variable Length Subnet Mask (VLSM) planning.
+  * Powered by Next.js 16 and Tailwind CSS v4, achieving a flawless 100/100 score across Google Lighthouse (Performance, Accessibility, Best Practices, and SEO).
+  * Built to full WCAG AA/AAA compliance standards with real-time, zero-latency client-side address calculation.
 
 <!-- AUTO-SUMMARY:END -->
 
