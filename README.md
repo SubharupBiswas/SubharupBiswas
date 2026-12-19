@@ -23,37 +23,34 @@
 | Area | Detected Technologies & Frameworks |
 | :--- | :--- |
 | **Languages** | TypeScript, JavaScript, Python, HTML, CSS, Shell |
-| **Frontend & UI** | Next.js 16 (App Router), React 19, React Server Components, Tailwind CSS (v4), Framer Motion, Chart.js, Vite 8 (Rolldown), HTML5 / CSS3 / Vanilla JS |
-| **Backend & Systems** | Node.js, Cloudflare Workers (V8 Isolate Runtime), Python, Flask, Prisma ORM (7.10.0), PostgreSQL, SQLite, REST APIs, JavaScript Bitwise Operations (`&`, `|`, `~`, `>>>`) |
-| **DevOps & Security** | Cloudflare Pages, Vercel, Workers AI (Meta Llama 3.1 8B), Multi-Provider AI Fallback (Gemini → OmniRoute → Groq), JWT Authentication, Multithreaded Port Scanning, Shannon Entropy Malware Analysis, Threat Intelligence (CVE Lookup), Telegram & Discord Alert Dispatchers |
+| **Frontend & UI** | Next.js 16 (App Router & Turbopack), React 19, Tailwind CSS (v4.0), Vite (Rolldown bundler), Framer Motion, Chart.js |
+| **Backend & Systems** | PostgreSQL (Local TCP Connection Pool), Prisma ORM, Flask, SQLite, V8 Runtime, Cloudflare Workers, Node.js |
+| **DevOps & Security** | Cloudflare Pages, GitHub Pages, JWT Authentication, XDR / Network Security / Port Scanner, Uptime Monitoring, AI Diagnostics |
 
 ### 🚀 Automated Repository Digest
 
-Subharup Biswas is a full-stack systems engineer specializing in high-performance edge computing, real-time telemetry platforms, serverless architectures, and cybersecurity tooling. His engineering output spans modern frontend architectures built with Next.js 16 App Router and React 19 alongside serverless backends operating on Cloudflare Workers V8 isolate runtimes and Python/Flask microservices. A core architectural theme across his work is low-latency processing—utilizing main-thread bitwise arithmetic for subnet operations, client-side static edge rendering, and deterministic mathematical fallbacks for edge-based AI forecasting.
+Subharup Biswas is a full-stack software engineer and distributed systems builder focused on high-performance edge applications, zero-latency network tooling, and production-grade reliability. Their technical portfolio demonstrates deep proficiency in building serverless architectures, custom binary stream processing engines, and real-time monitoring platforms using modern stacks like Next.js 16, React 19, and Cloudflare Workers. Across projects, emphasis is placed on sub-millisecond client-side calculations, strict timezone localization (IST), and resilient error-handling middleware.
 
-Biswas' software systems demonstrate production engineering rigor through multi-tier failure handling, explicit localization, and cost-aware design. He architects resilience into AI integrations using multi-provider waterfall cascades (such as Gemini to OmniRoute to Groq) and mathematical circuit breakers (moving averages and velocity dampening) to ensure uptime without inflating API expenses. His security and system tools feature multithreaded network scanning, Shannon entropy malware evaluation, unified Indian Standard Time (`Asia/Kolkata`) audit logs, and zero-cold-start edge deployments.
+Engineering capability extends into cybersecurity and infrastructure tooling, featuring enterprise-grade Extended Detection and Response (XDR) platforms, multithreaded network scanners, and automated AI-driven root-cause diagnostics. By combining deterministic mathematical fallbacks with edge-deployed LLM engines, the systems balance advanced feature sets with optimal performance, low latency, and efficient resource utilization.
 
-#### Featured Projects
+#### **Featured Projects**
 
-* **[pulseping](https://github.com/SubharupBiswas/pulseping)** ([Live Console](https://pulseping.subharup.com))
-  * Architected an operational uptime monitoring SaaS using Next.js 16 (Turbopack), React 19, Prisma ORM (7.10.0), and PostgreSQL connection pooling.
-  * Built a concurrent worker monitoring pool with a 5000ms `AbortController` timeout guard alongside an automated AI root-cause analysis waterfall (Gemini → OmniRoute → Groq).
-  * Serves zero-downtime public status boards, dead-man switches for inverse background jobs, and 10-second polling telemetry.
+* **[pulseping](https://github.com/SubharupBiswas/pulseping)** ([Live Demo](https://pulseping.subharup.com)): An enterprise-ready uptime and API monitoring SaaS built with Next.js 16, Prisma ORM, and PostgreSQL.
+  * Implements a concurrent worker pool featuring a 5000ms AbortController guard for real-time endpoint tracking and inverse background job heartbeats.
+  * Integrates multi-provider AI root-cause analysis via a Gemini, OmniRoute, and Groq waterfall without exploding API costs.
+  * Serves zero-downtime public status boards with sub-second response times.
 
-* **[RupeeCheck-AI](https://github.com/SubharupBiswas/RupeeCheck-AI)** ([Live Application](https://rupee.subharup.com))
-  * Engineered a zero-cold-start serverless FX tracking application deployed on Cloudflare Workers (V8 isolate runtime) paired with a Vite 8 / React 19 interface.
-  * Combined Meta's Llama 3.1 8B on Workers AI with a deterministic mathematical fallback engine (30-day moving average, 7-day velocity, rolling standard deviation) to prevent runtime failures.
-  * Implemented automated hourly market summary dispatches via Telegram Markdown and Discord embeds aligned with `Asia/Kolkata` (IST) timestamps.
+* **[VULNEXUS](https://github.com/SubharupBiswas/VULNEXUS)**: An enterprise-grade XDR cybersecurity platform built with a modular Python engine, Flask, and SQLite.
+  * Features multithreaded network scanning, Shannon entropy malware analysis, cross-platform OS auditing, and automated CVE intelligence lookup.
+  * Standardizes all database hooks and UI elements around India Standard Time (IST) localization and incorporates self-healing user bootstrapping.
 
-* **[VULNEXUS](https://github.com/SubharupBiswas/VULNEXUS)**
-  * Developed an Extended Detection and Response (XDR) platform using Python, Flask, SQLite, and JWT authentication.
-  * Integrated security analysis capabilities including multithreaded network port scanning, automated CVE threat intelligence lookups, and Shannon entropy malware inspection.
-  * Re-engineered database triggers, audit logging, and UI clock utilities for unified `Asia/Kolkata` (IST) time representation alongside automatic database user bootstrapping routines.
+* **[RupeeCheck-AI](https://github.com/SubharupBiswas/RupeeCheck-AI)** ([Live Demo](https://rupee.subharup.com)): A serverless edge application tracking 24/7 USD/INR spot exchange rates using Cloudflare Workers.
+  * Combines Meta's `llama-3.1-8b-instruct` on Workers AI with a deterministic mathematical fallback engine (moving averages, velocity, volatility) to project 30-day rate minimums.
+  * Features resilient CORS and error-handling middleware alongside automated hourly market summary dispatches to Telegram and Discord.
 
-* **[cidr-subnet-calculator](https://github.com/SubharupBiswas/cidr-subnet-calculator)** ([Live Application](https://subnetmask.tech))
-  * Built a client-side IPv4 binary stream subnet processing engine executing zero-latency bitwise arithmetic (`&`, `|`, `~`, `>>>`) directly on the V8 main thread.
-  * Architected with Next.js 16 App Router using static HTML export (`output: 'export'`) optimized for Cloudflare Pages edge delivery.
-  * Optimized Core Web Vitals to maintain zero Total Blocking Time (TBT) and 0 Cumulative Layout Shift (CLS) across visual binary topology displays and embedded widgets.
+* **[cidr-subnet-calculator](https://github.com/SubharupBiswas/cidr-subnet-calculator)** ([Live Demo](https://subnetmask.tech)): A zero-latency IPv4 binary stream processing engine and VLSM planner built with Next.js 16 and static export for Cloudflare Pages.
+  * Executes all network space calculations—such as CIDR boundaries, broadcast vectors, and wildcards—via pure bitwise arithmetic (`&`, `|`, `~`, `>>>`) directly on the V8 runtime with no server round-trips.
+  * Engineered with Core Web Vitals protections for zero Total Blocking Time (TBT) and zero Cumulative Layout Shift (CLS) alongside isolated embedded sandbox widgets.
 
 <!-- AUTO-SUMMARY:END -->
 
