@@ -33,5 +33,5 @@
   <text x="356" y="121" fill="#0969da" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-weight="700" font-size="14" text-anchor="end">0</text>
 
   <text class="card-text" x="24" y="146" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13.5">🤖 AI Engine Sync</text>
-  <text x="356" y="146" fill="#8250df" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-weight="700" font-size="12.5" text-anchor="end">Gemini 3.5 Flash-Lite</text>
+  <text x="356" y="146" fill="#8250df" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-weight="700" font-size="12.5" text-anchor="end">Gemini 3.8 Flash</text>
 </svg>
