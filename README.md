@@ -22,38 +22,38 @@
 
 | Area | Detected Technologies & Frameworks |
 | :--- | :--- |
-| **Languages** | TypeScript (v5.9.3), Python, JavaScript, HTML5, CSS3, Shell |
-| **Frontend & UI** | Next.js 16 (App Router, Turbopack, React Server Components), React 19, Tailwind CSS (v4.0), Framer Motion, Chart.js, Vite 8 (Rolldown bundler) |
-| **Backend & Systems** | Node.js, V8 Isolate Runtime, Flask, PostgreSQL (Local TCP Connection Pool), SQLite, Prisma ORM (v7.10.0), JWT Authentication, REST APIs |
-| **DevOps & Security** | Cloudflare Workers, Cloudflare Pages, GitHub Pages, Workers AI (`llama-3.1-8b-instruct`), Gemini, Groq, OmniRoute, Shannon Entropy Analysis, CVE Tracking, Multithreaded Port Scanning |
+| **Languages** | TypeScript, Python, JavaScript, CSS, HTML, Shell |
+| **Frontend & UI** | Next.js 16 (App Router, Turbopack, Static Export), React 19, Tailwind CSS v4, Vite 8 (Rolldown), Framer Motion, Chart.js, CSS Grid |
+| **Backend & Systems** | Cloudflare Workers (V8 Isolate), Workers AI (`@cf/meta/llama-3.1-8b-instruct`), Python, Flask, Prisma ORM, PostgreSQL (Local TCP Pool), SQLite, Multi-Provider AI Waterfall (Gemini / OmniRoute / Groq) |
+| **DevOps & Security** | Cloudflare Pages, Vercel, GitHub Pages, XDR / Multithreaded Port Scanning, Shannon Entropy Malware Analysis, CVE Lookup, JWT Authentication, Uptime Monitoring (10s Polling, Dead-Man Switches), Core Web Vitals Optimization |
 
 ### 🚀 Automated Repository Digest
 
-Subharup Biswas is a full-stack and systems-focused engineer demonstrating capabilities in edge computing, deterministic systems programming, and automated security architectures. Across multiple projects, the codebases emphasize sub-millisecond execution times, resilient failure handling, and zero-overhead client execution. Common architectural patterns include edge runtime isolation using Cloudflare Workers and V8 isolates, offline-first deterministic arithmetic fallbacks for distributed and AI workflows, and localized client-side compute to bypass network latency.
+SubharupBiswas's public repositories reflect a systems-oriented full-stack engineering focus centered on edge-native serverless architectures, real-time telemetry, and security tooling. Across these projects, the architecture consistently prioritizes low-latency execution—whether through Cloudflare Workers V8 isolates, pure client-side bitwise arithmetic, or local TCP PostgreSQL connection pooling—paired with resilient fallback mechanisms such as deterministic mathematical circuit breakers for LLM forecasting and multi-provider AI routing waterfalls.
 
-The developer displays proficiency across modern TypeScript ecosystems (Next.js 16, React 19) as well as Python-based systems engineering. Security workflows focus heavily on threat detection, automated CVE intelligence lookups, Shannon entropy malware inspection, and network security tooling, balanced by production-ready observability systems built with multi-provider failover chains and strict timeout guards.
+The portfolio demonstrates end-to-end ownership across both modern web stacks (Next.js 16, React 19, TypeScript, Tailwind CSS v4) and Python-based cybersecurity engines. Notable recurring engineering patterns include strict localization handling (explicit `Asia/Kolkata` IST persistence and rendering), zero-cold-start static edge prerendering, and defensive runtime guards such as `AbortController` timeouts and exception-safe CORS middleware.
 
-#### Featured Projects
+**Featured Projects**
 
-* **[pulseping](https://github.com/SubharupBiswas/pulseping)** — [Live Console](https://pulseping.subharup.com)
-  * Architected on Next.js 16 (Turbopack), React 19, Prisma ORM, and PostgreSQL with a local TCP connection pool for uptime and latency tracking.
-  * Implements an asynchronous worker pool with `AbortController` (5000ms guard, 2000ms minimum) to process concurrent pings and inbound dead-man switch heartbeats.
-  * Features an automated multi-provider AI root-cause analysis waterfall cascading across Gemini, OmniRoute, and Groq to optimize diagnostic costs.
+* **[pulseping](https://github.com/SubharupBiswas/pulseping)** ([Live Demo](https://pulseping.subharup.com))
+  * Executes 10-second uptime polling and inverse background job heartbeats (dead-man switches) through a concurrent worker pool with a 5000ms `AbortController` guard.
+  * Automates failure root-cause diagnostics using a multi-provider AI waterfall (Gemini → OmniRoute → Groq) to control inference costs.
+  * Built with Next.js 16 (Turbopack), React 19, TypeScript, Prisma ORM, and PostgreSQL over a Local TCP Connection Pool, serving zero-downtime public status boards.
 
 * **[VULNEXUS](https://github.com/SubharupBiswas/VULNEXUS)**
-  * Extended Detection & Response (XDR) engine built with Python, Flask, and SQLite for automated local security operations center (SOC) capabilities.
-  * Incorporates multithreaded network scanning, automated CVE intelligence lookup, OS configuration audits, and Shannon entropy malware payload analysis.
-  * Features unified Asia/Kolkata (IST) audit logging and a responsive CSS Grid centering architecture for zero-layout-shift UI metric displays.
+  * Modular Extended Detection & Response (XDR) platform powered by Python, Flask, SQLite, and JWT authentication for local SOC operations.
+  * Integrates multithreaded network/port scanning, Shannon entropy malware signature analysis, cross-platform OS configuration auditing, and automated CVE intelligence lookups.
+  * Features unified `Asia/Kolkata` (IST) database/UI timestamp synchronization, self-healing user bootstrapping in `database.py`, and CSS Grid concentric loader animations.
 
-* **[RupeeCheck-AI](https://github.com/SubharupBiswas/RupeeCheck-AI)** — [Live Application](https://rupee.subharup.com) · [API Endpoint](https://api-rupee.subharup.com/api/dashboard)
-  * Serverless edge engine deployed on Cloudflare Workers (V8 isolates) providing sub-50ms global TTFB and zero cold-start latency for 24/7 USD/INR tracking.
-  * Employs a hybrid forecasting engine pairing Meta's `llama-3.1-8b-instruct` via Workers AI with a deterministic mathematical fallback (30-day Moving Average, 7-day Velocity, and Volatility models).
-  * Built with top-level error middleware preventing Cloudflare Error 1101 CORS stripping, accompanied by automated Telegram and Discord dispatch systems.
+* **[RupeeCheck-AI](https://github.com/SubharupBiswas/RupeeCheck-AI)** ([Live Demo](https://rupee.subharup.com))
+  * Serverless 24/7 USD/INR spot tracker deployed on Cloudflare Workers (V8 isolate runtime), achieving sub-50ms global TTFB with zero cold-start latency.
+  * Pairs Meta's `@cf/meta/llama-3.1-8b-instruct` on Workers AI with a deterministic mathematical failover engine (30-day moving average, 7-day velocity, 30-day volatility, and piecewise linear projection).
+  * Dispatches automated hourly market summaries to Telegram and Discord, backed by resilient CORS/error-handling middleware and a React 19 + Vite 8 (Rolldown) + Chart.js frontend.
 
-* **[cidr-subnet-calculator](https://github.com/SubharupBiswas/cidr-subnet-calculator)** — [Live Application](https://subnetmask.tech)
-  * Client-side network calculation engine built on Next.js 16 App Router using pure bitwise arithmetic (`&`, `|`, `~`, `>>>`) directly on the V8 main thread.
-  * Statically exported (`output: 'export'`) for zero-latency execution on Cloudflare Pages without server round-trips or runtime API dependencies.
-  * Engineered with strict Core Web Vitals protections, achieving zero Total Blocking Time (TBT) and zero Cumulative Layout Shift (CLS) across interactive slider components.
+* **[cidr-subnet-calculator](https://github.com/SubharupBiswas/cidr-subnet-calculator)** ([Live Demo](https://subnetmask.tech))
+  * Zero-latency IPv4 binary stream processing engine computing CIDR boundaries, broadcast/wildcard masks, hex encodings, and usable host ranges via pure bitwise arithmetic (`&`, `|`, `~`, `>>>`).
+  * Statically exported (`output: 'export'`) with Next.js 16 App Router for edge delivery, engineered for zero Total Blocking Time (TBT) and 0 Cumulative Layout Shift (CLS).
+  * Includes a VLSM planner, binary stream topology visualizer, and context-localized sandboxed embeddable widgets.
 
 <!-- AUTO-SUMMARY:END -->
 
