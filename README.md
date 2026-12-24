@@ -22,38 +22,35 @@
 
 | Area | Detected Technologies & Frameworks |
 | :--- | :--- |
-| **Languages** | TypeScript (5.9.3), Python, JavaScript, CSS, HTML, Shell |
-| **Frontend & UI** | Next.js (16 / 16.3.4 App Router, Turbopack, Static Export), React (19 / 19.2.8), Tailwind CSS (v4.0), Vite 8 (Rolldown), Framer Motion, Chart.js, CSS Grid |
-| **Backend & Systems** | Prisma ORM (7.10.0), PostgreSQL (Local TCP Connection Pool), Flask, SQLite, Cloudflare Workers (V8 Isolates), Workers AI (`@cf/meta/llama-3.1-8b-instruct`), Multi-Provider AI Waterfall (Gemini → OmniRoute → Groq), JWT Authentication, Bitwise IPv4 Arithmetic |
-| **DevOps & Security** | Cloudflare Pages, GitHub Pages, Vercel, XDR & SOC Tooling (Multithreaded Port Scanner, Shannon Entropy Malware Analysis, CVE Lookup, OS Auditing), Concurrent Polling Workers (`AbortController`), Core Web Vitals Optimization |
+| **Languages** | TypeScript, Python, JavaScript, HTML, CSS, Shell |
+| **Frontend & UI** | Next.js 16 (App Router, Turbopack), React 19, Tailwind CSS v4, Framer Motion, Vite 8 (Rolldown), Chart.js |
+| **Backend & Systems** | V8 Isolate Runtime, Flask, Prisma 7, PostgreSQL (Local TCP Pool), SQLite, JWT Authentication, Workers AI (`@cf/meta/llama-3.1-8b-instruct`), Multi-Provider AI Waterfall (Gemini, OmniRoute, Groq) |
+| **DevOps & Security** | Cloudflare Workers, Cloudflare Pages, GitHub Pages, Vercel, Multithreaded Port & Network Scanning, Shannon Entropy Malware Analysis, CVE Threat Intelligence, Telegram & Discord Webhooks |
 
 ### 🚀 Automated Repository Digest
 
-SubharupBiswas's public portfolio demonstrates a strong focus on production-grade full-stack web engineering, edge-native serverless architectures, and deterministic resilience patterns. Across TypeScript and React 19 applications, the codebase emphasizes zero-latency execution and cost-efficient fault tolerance—evidenced by Cloudflare Workers V8 isolate deployments with sub-50ms TTFB, static Next.js 16 edge exports, multi-provider AI failover waterfalls, and mathematical circuit breakers that backstop LLM forecasting with deterministic statistical models.
+SubharupBiswas's portfolio centers on production-grade full-stack TypeScript engineering, edge-native serverless architectures, and low-latency systems tooling. Across web and cloud-edge projects, there is a clear emphasis on Next.js 16, React 19, and Cloudflare's V8 isolate runtime to achieve static edge prerendering, sub-50ms global TTFB, and strict Core Web Vitals compliance. Rather than relying solely on external APIs or naive LLM calls, these systems pair AI inference with deterministic mathematical fallbacks, circuit breakers, and pure client-side bitwise computation.
 
-In parallel, the repositories reflect deep systems, observability, and cybersecurity capabilities. From Python-based Extended Detection and Response (XDR) tooling featuring multithreaded network scanning and Shannon entropy malware analysis to real-time uptime monitoring with concurrent worker pools and dead-man switches, the architecture prioritizes operational reliability, strict `Asia/Kolkata` (IST) timestamp synchronization, and Core Web Vitals performance (0 TBT, 0 CLS).
+Beyond frontend and edge infrastructure, the repositories demonstrate strong backend observability and cybersecurity capabilities. Key architectural patterns include concurrent worker pools with `AbortController` timeout guards, local TCP PostgreSQL connection pooling via Prisma 7, multithreaded network auditing in Python/Flask, and unified `Asia/Kolkata` (IST) timestamp localization across database hooks and UI layers.
 
 **Featured Projects**
 
 * **[pulseping](https://github.com/SubharupBiswas/pulseping)** ([Live Demo](https://pulseping.subharup.com))
-  * Built with Next.js 16.3.4 (Turbopack), React 19.2.8, TypeScript 5.9.3, Prisma 7.10.0, and PostgreSQL (Local TCP Connection Pool).
-  * Executes 10s endpoint polling via a concurrent worker pool guarded by an `AbortController` (5000ms timeout, 2000ms minimum), alongside inverse background job heartbeats (dead-man switches) and zero-downtime public status boards.
-  * Automates failure root-cause diagnostics through a multi-provider AI waterfall (`Gemini → OmniRoute → Groq`) designed to prevent API cost spikes.
-
+  * Built with Next.js 16 (Turbopack), React 19, Prisma 7.10, and PostgreSQL (Local TCP Connection Pool) for 10-second endpoint polling, inverse dead-man switches, and sub-second public status boards.
+  * Executes checks through a concurrent worker pool protected by an `AbortController` 5000ms timeout guard (2000ms minimum).
+  * Automates failure root-cause diagnostics using a cost-controlled multi-provider AI waterfall (`Gemini → OmniRoute → Groq`).
 * **[VULNEXUS](https://github.com/SubharupBiswas/VULNEXUS)**
-  * Modular Python XDR platform (Flask, SQLite, JWT authentication) integrating multithreaded network/port scanning, Shannon entropy malware signature analysis, cross-platform OS auditing, and automated CVE intelligence lookup.
-  * Standardizes `Asia/Kolkata` (IST) timestamps across backend database writes, audit logs, and frontend `ui.js` rendering, paired with self-healing user bootstrapping in `database.py`.
-  * Re-engineered SOC dashboard UI using CSS Grid concentric loader centering (`display: grid; place-items: center;`) to eliminate layout shifts across viewports.
-
+  * Modular Python and Flask XDR platform backed by SQLite and JWT authentication, featuring multithreaded network/port scanning and cross-platform OS auditing.
+  * Integrates Shannon entropy malware signature analysis and automated CVE threat intelligence lookups within a responsive SOC web dashboard.
+  * Implements self-healing database user bootstrapping, CSS Grid concentric loader synchronization, and explicit `Asia/Kolkata` (IST) timestamping across backend audit hooks.
 * **[RupeeCheck-AI](https://github.com/SubharupBiswas/RupeeCheck-AI)** ([Live Demo](https://rupee.subharup.com))
-  * 100% free-tier serverless edge application on Cloudflare Workers (V8 isolate runtime) delivering sub-50ms global TTFB and zero cold-start latency, paired with a React 19, Vite 8 (Rolldown), and Chart.js frontend with 30-second live polling.
-  * Combines `@cf/meta/llama-3.1-8b-instruct` on Workers AI with a deterministic mathematical failover engine (30-day Moving Average, 7-day Velocity, 30-day Volatility, and piecewise linear projection).
-  * Implements top-level CORS exception middleware to prevent `Cloudflare Error 1101` header stripping, full IST localization, and automated hourly market dispatches to Telegram and Discord.
-
+  * Zero-cold-start serverless edge application on Cloudflare Workers (V8 isolate runtime) achieving sub-50ms global TTFB, paired with a React 19, Vite 8 (Rolldown), and Chart.js frontend.
+  * Combines Meta's `@cf/meta/llama-3.1-8b-instruct` on Workers AI with a deterministic mathematical failover engine (30-day moving average, 7-day velocity, and 30-day volatility) for 30-day rate projections.
+  * Features resilient CORS/error-handling middleware to prevent Cloudflare Error 1101 header stripping and dispatches automated hourly market summaries to Telegram and Discord.
 * **[cidr-subnet-calculator](https://github.com/SubharupBiswas/cidr-subnet-calculator)** ([Live Demo](https://subnetmask.tech))
-  * Client-side IPv4 binary stream processing engine built with Next.js 16 App Router (`output: 'export'`), React, TypeScript, and Tailwind CSS for static edge delivery on Cloudflare Pages.
-  * Calculates CIDR boundaries, broadcast vectors, wildcard masks, usable host ranges, and hex/binary breakdowns via pure bitwise arithmetic (`&`, `|`, `~`, `>>>`) in the V8 main thread with full offline support.
-  * Engineered for Core Web Vitals (0 TBT, 0 CLS) with context-isolated embeddable widgets, a VLSM planner, and a statically generated technical guide.
+  * Zero-latency IPv4 CIDR subnetting and VLSM planning engine built with Next.js 16 App Router (`output: 'export'`), React Server Components, and Tailwind CSS for static edge delivery.
+  * Computes network, broadcast, wildcard, and binary topology parameters directly on the V8 runtime using pure bitwise arithmetic (`&`, `|`, `~`, `>>>`) with zero server round-trips.
+  * Engineered for Core Web Vitals (0 TBT, 0 CLS) with context-isolated embedded widgets and an alpha-transparency CSS mask navigation rail.
 
 <!-- AUTO-SUMMARY:END -->
 
